@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+figures/output/
+experiments/v31_parts/
+experiments/external_parts/
+experiments/*.pkl
+experiments/*_log.txt
+stebmf/audit/
+stebmf/zenodo_metadata.json
